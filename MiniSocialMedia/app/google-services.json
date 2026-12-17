@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "626257357353",
+    "project_id": "minisocialmedia-83de2",
+    "storage_bucket": "minisocialmedia-83de2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626257357353:android:58d840e9fce7fc5280ca38",
+        "android_client_info": {
+          "package_name": "com.example.minisocialmedia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6V915s-CZfct6p0x3MU0P2J9hUZWLye4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
